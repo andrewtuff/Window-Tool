@@ -64,8 +64,8 @@ Download the latest WinTool.exe
 Right-click → Run as administrator
 Option 2: Build from source 🔧
 powershell
-git clone (https://github.com/andrewtuff/Window-Tool).git
-cd WinTool
+git clone https://github.com/andrewtuff/Window-Tool.git
+cd Window-Tool
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 
 📂 Output location: bin\Release\net8.0-windows\win-x64\publish\WinTool.exe
