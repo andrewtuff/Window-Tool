@@ -1,22 +1,4 @@
-<p align="center">
-<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
-<img src="https://img.shields.io/badge/Platform-x64-555555?style=for-the-badge&logo=windows11&logoColor=white" alt="x64" />
-<img src="https://img.shields.io/badge/.NET-WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET WPF" />
-<img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
-<img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status" />
-</p>
-
-<h1 align="center">🛠️ WinTool</h1>
-
-<p align="center">
-<b>A lightweight Windows optimization and administration toolkit in one simple app.</b><br/>
-<i>No more hunting across scattered utilities — everything lives in one window.</i>
-</p>
-
-<p align="center">
-<i>Made by <a href="https://github.com/andrewtuff">@andrewtuff</a></i>
-</p>
-
+<p align="center"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" /> <img src="https://img.shields.io/badge/Platform-x64-555555?style=for-the-badge&logo=windows11&logoColor=white" alt="x64" /> <img src="https://img.shields.io/badge/.NET-WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET WPF" /> <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" /> <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status" /> </p> <h1 align="center">🛠️ WinTool</h1> <p align="center"> <b>A lightweight Windows optimization and administration toolkit in one simple app.</b> </p> <p align="center"> <i>No more hunting across scattered utilities — everything lives in one window.</i> </p> <p align="center"> <i>Made by <a href="https://github.com/andrewtuff">@andrewtuff</a></i> </p>
 📖 Table of Contents
 ✨ Introduction
 🚀 Features
@@ -80,6 +62,11 @@ Option 1: Download a prebuilt release (recommended) ⭐
 Go to the Releases page
 Download the latest WinTool.exe
 Right-click → Run as administrator
+Option 2: Build from source 🔧
+powershell
+git clone (https://github.com/andrewtuff/Window-Tool).git
+cd WinTool
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 
 📂 Output location: bin\Release\net8.0-windows\win-x64\publish\WinTool.exe
 
@@ -141,22 +128,14 @@ Found a bug? Please open an Issue and include:
 🖼️ Screenshots or error messages, if available
 📜 License
 
-This project is licensed under the MIT License — see the LICENSE file for details. (⚠️ change if you use a different license)
+This project is licensed under the MIT License. See the LICENSE file for details. (⚠️ change if you use a different license)
 
 👨‍💻 Made by
 
 Made with ❤️ by @andrewtuff
 
-<p align="center">
-<a href="https://github.com/andrewtuff">
-<img src="https://img.shields.io/badge/Made%20by-%40andrewtuff-181717?style=for-the-badge&logo=github&logoColor=white" alt="Made by @andrewtuff" />
-</a>
-</p>
-
+<p align="center"> <a href="https://github.com/andrewtuff"> <img src="https://img.shields.io/badge/Made%20by-%40andrewtuff-181717?style=for-the-badge&logo=github&logoColor=white" alt="Made by @andrewtuff" /> </a> </p>
 💖 Acknowledgments
 🙏 Thanks to the open-source community and the developers of the tools this project draws inspiration from
 🎨 Badges provided by shields.io
-
-<p align="center">
-<b>If WinTool helped you, consider giving it a ⭐ on GitHub!</b>
-</p>
+<p align="center"> <b>If WinTool helped you, consider giving it a ⭐ on GitHub!</b> </p>
